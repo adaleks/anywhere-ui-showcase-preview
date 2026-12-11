@@ -1,0 +1,11 @@
+var __assign=this&&this.__assign||function(){__assign=Object.assign||function(t){for(var i,n=1,r=arguments.length;n<r;n++){i=arguments[n];for(var s in i)if(Object.prototype.hasOwnProperty.call(i,s))t[s]=i[s]}return t};return __assign.apply(this,arguments)};var __spreadArray=this&&this.__spreadArray||function(t,i,n){if(n||arguments.length===2)for(var r=0,s=i.length,e;r<s;r++){if(e||!(r in i)){if(!e)e=Array.prototype.slice.call(i,0,r);e[r]=i[r]}}return t.concat(e||Array.prototype.slice.call(i))};System.register([],(function(t){"use strict";return{execute:function(){
+/**
+             * Framework-agnostic toast/message store.
+             *
+             * Include one `<any-toast>` in the app and call `toast.show(...)` from any
+             * framework (or plain JavaScript).
+             */
+var i=0;var n=/** @class */function(){function t(){this.messages=[];this.listeners=new Set;this.timers=new Map}Object.defineProperty(t.prototype,"snapshot",{
+/** Current immutable snapshot. */
+get:function(){return this.messages.map((function(t){return __assign({},t)}))},enumerable:false,configurable:true});t.prototype.show=function(t){var n=this;var r;var s=(r=t.id)!==null&&r!==void 0?r:"any-toast-".concat(++i);var e=__assign(__assign({severity:"info",life:3e3,closable:true},t),{id:s});this.messages=__spreadArray(__spreadArray([],this.messages,true),[e],false);this.notify();if(e.life&&e.life>0&&typeof window!=="undefined"){var a=window.setTimeout((function(){return n.remove(s)}),e.life);this.timers.set(s,a)}return s};t.prototype.remove=function(t){var i=this.timers.get(t);if(i&&typeof window!=="undefined"){window.clearTimeout(i)}this.timers.delete(t);var n=this.messages.filter((function(i){return i.id!==t}));if(n.length===this.messages.length)return;this.messages=n;this.notify()};t.prototype.clear=function(){for(var t=0,i=this.timers.values();t<i.length;t++){var n=i[t];if(typeof window!=="undefined"){window.clearTimeout(n)}}this.timers.clear();if(!this.messages.length)return;this.messages=[];this.notify()};t.prototype.subscribe=function(t){var i=this;this.listeners.add(t);t(this.snapshot);return function(){return i.listeners.delete(t)}};t.prototype.notify=function(){var t=this.snapshot;for(var i=0,n=this.listeners;i<n.length;i++){var r=n[i];r(t)}};return t}();t("T",n);
+/** Shared toast store used by `any-toast`. */var r=t("t",new n)}}}));
