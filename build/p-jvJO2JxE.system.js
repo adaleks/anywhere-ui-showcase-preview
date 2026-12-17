@@ -1,0 +1,6 @@
+var __assign=this&&this.__assign||function(){__assign=Object.assign||function(e){for(var i,t=1,s=arguments.length;t<s;t++){i=arguments[t];for(var n in i)if(Object.prototype.hasOwnProperty.call(i,n))e[n]=i[n]}return e};return __assign.apply(this,arguments)};System.register(["./p-CrYAAcUw.system.js","./p-C-FdaKR_.system.js"],(function(e){"use strict";var i;return{setters:[function(t){i=t.a;e({DEVICE_MODE_ATTRIBUTE:t.f,DeviceModeController:t.D,initialize:t.i,resolveDeviceMode:t.r,setDeviceMode:t.c,setMobileBreakpoint:t.d,subscribeDeviceMode:t.e})},function(i){e({ToastManager:i.T,toast:i.t})}],execute:function(){
+// const translation: Translation = {
+//   emptyMessage: "No results found",
+//   emptyFilterMessage: "No results found",
+// };
+var t=e("setupConfig",(function(e){var t=window;var s=t.AnywhereUI;if(s&&s.config&&s.config.constructor.name!=="Object"){return}var n={};if(e._ael){n.ael=e._ael}if(e._rel){n.rel=e._rel}if(e._ce){n.ce=e._ce}i(n);t.AnywhereUI=t.AnywhereUI||{};t.AnywhereUI.config=__assign(__assign({},t.AnywhereUI.config),e);return t.AnywhereUI.config}))}}}));
