@@ -15,6 +15,7 @@
 
 - Mark the ES module build output as type module (Node MODULE_TYPELESS_PACKAGE_JSON warning) [#341](https://github.com/adaleks/anywhere-ui/issues/341)
 - Iconify icons do not render in Menu, ContextMenu, Menubar and Breadcrumb [#383](https://github.com/adaleks/anywhere-ui/issues/383)
+- Form controls: DatePicker is not form-associated; Listbox and RadioGroup validation props [#395](https://github.com/adaleks/anywhere-ui/issues/395)
 
 ---
 
