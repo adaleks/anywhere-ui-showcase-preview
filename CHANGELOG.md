@@ -5,6 +5,7 @@
 
  **Implemented New Features and Enhancements:**
 
+- Shadow DOM for InputText, InputNumber and InputTextarea (hydrate with children in every framework) [#340](https://github.com/adaleks/anywhere-ui/issues/340)
 - API audit before 1.0: inventory of props, events, methods and parts [#380](https://github.com/adaleks/anywhere-ui/issues/380)
 - One event naming convention, old names deprecated [#381](https://github.com/adaleks/anywhere-ui/issues/381)
 - Deprecate the old any-* CSS part aliases [#382](https://github.com/adaleks/anywhere-ui/issues/382)
@@ -14,6 +15,7 @@
  **Fixed Bugs:**
 
 - Mark the ES module build output as type module (Node MODULE_TYPELESS_PACKAGE_JSON warning) [#341](https://github.com/adaleks/anywhere-ui/issues/341)
+- Verify React /next with slotted children in InputText, InputNumber and InputTextarea [#342](https://github.com/adaleks/anywhere-ui/issues/342)
 - Iconify icons do not render in Menu, ContextMenu, Menubar and Breadcrumb [#383](https://github.com/adaleks/anywhere-ui/issues/383)
 - Form controls: DatePicker is not form-associated; Listbox and RadioGroup validation props [#395](https://github.com/adaleks/anywhere-ui/issues/395)
 
