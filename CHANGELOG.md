@@ -11,6 +11,7 @@
 - Deprecate the old any-* CSS part aliases [#382](https://github.com/adaleks/anywhere-ui/issues/382)
 - Public seed tokens that the CSS framework integrations map to [#388](https://github.com/adaleks/anywhere-ui/issues/388)
 - Tailwind CSS integration (v4 and v3) [#389](https://github.com/adaleks/anywhere-ui/issues/389)
+- Bootstrap 5.3 and Bulma 1.x integration [#390](https://github.com/adaleks/anywhere-ui/issues/390)
 - Password component [#391](https://github.com/adaleks/anywhere-ui/issues/391)
 - Consistent method and prop names, shared props on every component [#394](https://github.com/adaleks/anywhere-ui/issues/394)
 
