@@ -23,6 +23,10 @@
 - Iconify icons do not render in Menu, ContextMenu, Menubar and Breadcrumb [#383](https://github.com/adaleks/anywhere-ui/issues/383)
 - Form controls: DatePicker is not form-associated; Listbox and RadioGroup validation props [#395](https://github.com/adaleks/anywhere-ui/issues/395)
 
+ **Documentations:**
+
+- Migrating to 1.0 guide [#384](https://github.com/adaleks/anywhere-ui/issues/384)
+
 ---
 
 ## [v0.12.0](https://github.com/adaleks/anywhere-ui/tree/v0.12.0) (25/12/2026)
