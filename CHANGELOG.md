@@ -14,6 +14,7 @@
 - Bootstrap 5.3 and Bulma 1.x integration [#390](https://github.com/adaleks/anywhere-ui/issues/390)
 - Password component [#391](https://github.com/adaleks/anywhere-ui/issues/391)
 - Consistent method and prop names, shared props on every component [#394](https://github.com/adaleks/anywhere-ui/issues/394)
+- Showcase: New / Updated / Deprecated badges and a per-page changes list [#407](https://github.com/adaleks/anywhere-ui/issues/407)
 
  **Fixed Bugs:**
 
