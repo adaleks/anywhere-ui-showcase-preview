@@ -10,6 +10,7 @@
 - One event naming convention, old names deprecated [#381](https://github.com/adaleks/anywhere-ui/issues/381)
 - Deprecate the old any-* CSS part aliases [#382](https://github.com/adaleks/anywhere-ui/issues/382)
 - Public seed tokens that the CSS framework integrations map to [#388](https://github.com/adaleks/anywhere-ui/issues/388)
+- Password component [#391](https://github.com/adaleks/anywhere-ui/issues/391)
 - Consistent method and prop names, shared props on every component [#394](https://github.com/adaleks/anywhere-ui/issues/394)
 
  **Fixed Bugs:**
