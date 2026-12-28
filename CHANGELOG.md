@@ -15,6 +15,7 @@
 - Password component [#391](https://github.com/adaleks/anywhere-ui/issues/391)
 - Consistent method and prop names, shared props on every component [#394](https://github.com/adaleks/anywhere-ui/issues/394)
 - Showcase: New / Updated / Deprecated badges and a per-page changes list [#407](https://github.com/adaleks/anywhere-ui/issues/407)
+- Migration codemod: `npx @anywhere-ui/migrate` and `ng update` for 0.13 → 1.0 [#410](https://github.com/adaleks/anywhere-ui/issues/410)
 
  **Fixed Bugs:**
 
