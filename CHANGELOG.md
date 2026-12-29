@@ -5,6 +5,7 @@
 
  **Implemented New Features and Enhancements:**
 
+- deviceMode "auto" as the default [#385](https://github.com/adaleks/anywhere-ui/issues/385)
 - Remove the APIs deprecated in 0.13.0 [#386](https://github.com/adaleks/anywhere-ui/issues/386)
 
 ---
