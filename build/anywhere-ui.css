@@ -710,13 +710,7 @@
 
 :root {
   --any-primary-500: #8f00ff;
-  --primaryColorRGBValue: 143, 0, 255;
-  --primaryDarkColorRGBValue: 114, 0, 204;
-  --primaryDarkerColorRGBValue: 85, 0, 153;
   --any-primary-contrast: #ffffff;
-  --primary-color-h: 273.6;
-  --primary-color-s: 100%;
-  --primary-color-l: 50%;
   --any-font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif, Apple Color Emoji,
     Segoe UI Emoji, Segoe UI Symbol;
   --fontSize: 1rem;
@@ -1101,15 +1095,9 @@
 :root[theme=anywhere-default-dark-violet],
 :root[data-theme=anywhere-default-dark-violet] {
   --any-primary-500: #c75aae;
-  --primaryColorRGBValue: 199, 90, 174;
   --any-primary-600: #ba489d;
-  --primaryDarkColorRGBValue: 114, 0, 204;
   --any-primary-700: #a62e84;
-  --primaryDarkerColorRGBValue: 85, 0, 153;
   --any-primary-contrast: #ffffff;
-  --primary-color-h: 314;
-  --primary-color-s: 49%;
-  --primary-color-l: 57%;
   --any-text: rgba(255, 255, 255, 0.87);
   --any-text-muted: rgba(255, 255, 255, 0.6);
   --any-focus-color: hsl(from var(--any-primary-500) h s calc(l + 10));
@@ -1353,15 +1341,9 @@
 :root[theme=anywhere-default-dark-purple],
 :root[data-theme=anywhere-default-dark-purple] {
   --any-primary-500: #966fd6;
-  --primaryColorRGBValue: 150, 111, 214;
   --any-primary-600: #835ccc;
-  --primaryDarkColorRGBValue: 131, 92, 204;
   --any-primary-700: #6840bc;
-  --primaryDarkerColorRGBValue: 104, 64, 188;
   --any-primary-contrast: #ffffff;
-  --primary-color-h: 263;
-  --primary-color-s: 44%;
-  --primary-color-l: 64%;
   --any-text: rgba(255, 255, 255, 0.87);
   --any-text-muted: rgba(255, 255, 255, 0.6);
   --any-focus-color: hsl(from var(--any-primary-500) h s calc(l + 10));
@@ -1589,15 +1571,9 @@
 :root[theme=anywhere-default-light-purple],
 :root[data-theme=anywhere-default-light-purple] {
   --any-primary-500: #9932cc;
-  --primaryColorRGBValue: 153, 50, 204;
   --any-primary-600: #8626c0;
-  --primaryDarkColorRGBValue: 134, 38, 192;
   --any-primary-700: #6b13ad;
-  --primaryDarkerColorRGBValue: 107, 19, 173;
   --any-primary-contrast: #ffffff;
-  --primary-color-h: 280;
-  --primary-color-s: 61%;
-  --primary-color-l: 50%;
 }
 
 :root[theme=bootstrap4-light-blue],
@@ -1750,15 +1726,9 @@
 :root[theme=bootstrap4-light-blue],
 :root[data-theme=bootstrap4-light-blue] {
   --any-primary-500: #007bff;
-  --primaryColorRGBValue: 0, 123, 255;
   --any-primary-600: #0069d9;
-  --primaryDarkColorRGBValue: 0, 105, 217;
   --any-primary-700: #0062cc;
-  --primaryDarkerColorRGBValue: 0, 98, 204;
   --any-primary-contrast: #ffffff;
-  --primary-color-h: 211.1;
-  --primary-color-s: 100%;
-  --primary-color-l: 50%;
   --any-radius: 4px;
   --buttonPadding: 0.5rem 0.75rem;
   --inputHoverBorderColor: #ced4da;
@@ -1986,15 +1956,9 @@
 :root[theme=bootstrap4-light-purple],
 :root[data-theme=bootstrap4-light-purple] {
   --any-primary-500: #883cae;
-  --primaryColorRGBValue: 136, 60, 174;
   --any-primary-600: #7a38a7;
-  --primaryDarkColorRGBValue: 122, 56, 167;
   --any-primary-700: #68329e;
-  --primaryDarkerColorRGBValue: 104, 50, 158;
   --any-primary-contrast: #ffffff;
-  --primary-color-h: 270;
-  --primary-color-s: 52%;
-  --primary-color-l: 41%;
   --any-radius: 4px;
   --buttonPadding: 0.5rem 0.75rem;
   --inputHoverBorderColor: #ced4da;
@@ -2226,15 +2190,9 @@
 :root[theme=bootstrap4-dark-blue],
 :root[data-theme=bootstrap4-dark-blue] {
   --any-primary-500: #8dd0ff;
-  --primaryColorRGBValue: 141, 208, 255;
   --any-primary-600: #56bdff;
-  --primaryDarkColorRGBValue: 86, 189, 255;
   --any-primary-700: #1dadff;
-  --primaryDarkerColorRGBValue: 29, 173, 255;
   --any-primary-contrast: #151515;
-  --primary-color-h: 205;
-  --primary-color-s: 100%;
-  --primary-color-l: 78%;
   --any-text: rgba(255, 255, 255, 0.87);
   --any-text-muted: rgba(255, 255, 255, 0.6);
   --any-radius: 4px;
@@ -2495,15 +2453,9 @@
 :root[theme=bootstrap4-dark-purple],
 :root[data-theme=bootstrap4-dark-purple] {
   --any-primary-500: #c298d8;
-  --primaryColorRGBValue: 194, 152, 216;
   --any-primary-600: #aa70c7;
-  --primaryDarkColorRGBValue: 170, 112, 199;
   --any-primary-700: #9954bb;
-  --primaryDarkerColorRGBValue: 153, 84, 187;
   --any-primary-contrast: #151515;
-  --primary-color-h: 279;
-  --primary-color-s: 45%;
-  --primary-color-l: 72%;
   --any-text: rgba(255, 255, 255, 0.87);
   --any-text-muted: rgba(255, 255, 255, 0.6);
   --any-radius: 4px;
