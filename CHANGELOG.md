@@ -7,6 +7,7 @@
 
 - Message component [#420](https://github.com/adaleks/anywhere-ui/issues/420)
 - ProgressSpinner component [#421](https://github.com/adaleks/anywhere-ui/issues/421)
+- Keep the next release visible in the changelog and the release notes [#441](https://github.com/adaleks/anywhere-ui/issues/441)
 
 ---
 
