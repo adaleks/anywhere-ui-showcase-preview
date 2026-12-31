@@ -1,0 +1,1 @@
+const t=(t,r)=>{if(null==t||""===t.trim())return r;try{return JSON.parse(t)}catch{return console.warn(`[anywhere-ui] ignored an attribute that is not valid JSON: ${t.slice(0,80)}`),r}};export{t as p}
