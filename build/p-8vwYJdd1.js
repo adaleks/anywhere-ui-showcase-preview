@@ -1,0 +1,1 @@
+import{l as a,I as t}from"./p-CztDRAs5.js";import"./p-Ca2jdnJT.js";const s=a=>!!a&&a.includes(":")&&!a.startsWith("text:"),i=new WeakMap,r=async(r,e,o={})=>{if(r)if(s(e)){if(i.get(r)!==e){i.set(r,e);try{await a([e])}catch{return void(i.get(r)===e&&i.delete(r))}i.get(r)===e&&(r.innerHTML=t.renderHTML(e,o))}}else i.has(r)&&(i.delete(r),r.innerHTML="")};export{s as i,r}
