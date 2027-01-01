@@ -1,0 +1,1 @@
+class e{}e.EMPTY_MESSAGE="emptyMessage",e.EMPTY_FILTER_MESSAGE="emptyFilterMessage",e.CHOOSE="choose",e.PASSWORD_PROMPT="passwordPrompt",e.WEAK="weak",e.MEDIUM="medium",e.STRONG="strong",e.SHOW_PASSWORD="showPassword",e.CLOSE="close",e.LOADING="loading",e.MORE_ITEMS="moreItems",e.OTP_CHARACTER="otpCharacter",e.RATING_STAR="ratingStar",e.TOGGLE="toggle";export{e as T}
