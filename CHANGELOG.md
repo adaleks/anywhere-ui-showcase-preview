@@ -18,6 +18,7 @@
 - Disabled any-button still dispatches click on its host [#458](https://github.com/adaleks/anywhere-ui/issues/458)
 - Mobile: the keyboard flashes after choosing an option in the Dropdown and MultiSelect sheets [#460](https://github.com/adaleks/anywhere-ui/issues/460)
 - Showcase: the Surface picker in the theme settings changes nothing [#463](https://github.com/adaleks/anywhere-ui/issues/463)
+- Release notes: the jump to a version can stop at the wrong place [#475](https://github.com/adaleks/anywhere-ui/issues/475)
 - Server rendering: an explicit false boolean prop of a form control arrives as true (Angular, Vue) [#478](https://github.com/adaleks/anywhere-ui/issues/478)
 
 ---

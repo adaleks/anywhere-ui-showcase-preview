@@ -270,6 +270,58 @@ const renderVersionLink = (release, index, latest, latestYear) => {
     </a>`;
 };
 
+/** What a reader does to scroll on their own: it ends a jump. */
+const READER_INPUT = ["wheel", "touchstart", "pointerdown", "keydown"];
+/** The frames the page has to rest at the target before a jump is over. */
+const SETTLED_FRAMES = 20;
+
+/**
+ * Scrolls the page to `target`, `offset()` below the top, and follows it (#475): an icon, a font or a screenshot above
+ * the target can change its height on the way, and the browser would still scroll to the old
+ * place. Returns a function that ends the jump; the reader's own input ends it too.
+ */
+const jumpTo = (target, offset) => {
+  const root = document.scrollingElement || document.documentElement;
+  const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  const wanted = () => {
+    const top = target.getBoundingClientRect().top + window.scrollY - offset();
+    return Math.round(Math.max(0, Math.min(top, root.scrollHeight - window.innerHeight)));
+  };
+  let goal = NaN;
+  let last = NaN;
+  let still = 0;
+  let frame = 0;
+  const stop = () => {
+    cancelAnimationFrame(frame);
+    READER_INPUT.forEach((type) => window.removeEventListener(type, interrupt, true));
+  };
+  // the browser's own smooth scroll outlives the jump, and a wheel does not end it: hold the page here
+  const interrupt = () => {
+    stop();
+    if (Math.abs(window.scrollY - goal) > 1) window.scrollTo({ top: window.scrollY, behavior: "instant" });
+  };
+  const follow = () => {
+    // another page replaced this one
+    if (!target.isConnected) return stop();
+    const next = wanted();
+    still = window.scrollY === last ? still + 1 : 0;
+    last = window.scrollY;
+    if (Math.abs(next - goal) > 1 || Number.isNaN(goal)) {
+      goal = next;
+      still = 0;
+      window.scrollTo({ top: goal, behavior: reduce ? "instant" : "smooth" });
+    } else if (still >= SETTLED_FRAMES) {
+      // resting somewhere else: something cut the smooth scroll short
+      if (Math.abs(window.scrollY - goal) > 1) window.scrollTo({ top: goal, behavior: "instant" });
+      return stop();
+    }
+    frame = requestAnimationFrame(follow);
+  };
+  READER_INPUT.forEach((type) => window.addEventListener(type, interrupt, { capture: true, passive: true }));
+  follow();
+  return stop;
+};
+
 /**
  * The version list: a sticky column on wide screens, a sticky bar on narrow
  * ones. It marks the version being read and scrolls to a version below the
@@ -332,7 +384,9 @@ const setupVersionNav = (page) => {
       markActive();
     });
   };
+  let stopJump = () => {};
   const detach = () => {
+    stopJump();
     window.removeEventListener("scroll", schedule);
     window.removeEventListener("resize", schedule);
   };
@@ -344,9 +398,8 @@ const setupVersionNav = (page) => {
       event.preventDefault();
       const target = page.querySelector(`#${link.dataset.version}`);
       if (!target) return;
-      const top = target.getBoundingClientRect().top + window.scrollY - covered() - 16;
-      const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-      window.scrollTo({ top, behavior: reduce ? "auto" : "smooth" });
+      stopJump();
+      stopJump = jumpTo(target, () => covered() + 16);
       // a shareable link to the version, without a route change
       history.replaceState(history.state, "", `${location.pathname}${location.search}#${link.dataset.version}`);
     })
